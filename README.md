@@ -2,7 +2,7 @@
 
 > **Maturity Level**: Basic - Production-ready and actively evolving.
 >
-> **Version**: v2.0.1
+> **Version**: v2.0.2
 
 Heartbeat is a Go package for exposing health endpoints. `Handler` returns a
 standard `http.Handler`, so it works with `net/http`, Gin, chi, Echo or any
@@ -209,7 +209,7 @@ response.
 
 ### Quick Start
 
-The root module supports Go 1.26 or newer and builds with the Go 1.27.2
+The root module supports Go 1.26 or newer and builds with the Go 1.27.5
 toolchain, which is also what the build images use.
 The standard build is Docker-first: install Docker with the Compose plugin to
 run the complete validation suite without a host Go toolchain.

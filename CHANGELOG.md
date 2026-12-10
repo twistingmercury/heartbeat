@@ -7,6 +7,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.2] - 2026-12-10
+
+### Changed
+
+- Development builds use the `go1.27.5` toolchain, which fixes a standard
+  library vulnerability flagged by govulncheck. The minimum Go version for
+  consumers is still 1.26.
+- Build and test images use Go 1.27.5 and Alpine 3.24.4.
+
 ## [2.0.1] - 2026-10-15
 
 ### Security
