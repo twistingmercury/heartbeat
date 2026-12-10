@@ -10,6 +10,13 @@ other router, and adds no web framework to your dependencies. It checks
 HTTP services and application-defined dependencies, then returns one aggregate
 health response suitable for Kubernetes readiness and liveness probes.
 
+## Full disclosure
+
+I started this project before agentic coding was a thing, so its roots are
+hand-coded. I have since transitioned to using
+[Claude Code](https://claude.com/claude-code) to maintain it. I also rely
+heavily on my tool [milhouse](https://github.com/twistingmercury/milhouse).
+
 ## Table of Contents
 
 - [Usage](#usage)
@@ -19,7 +26,6 @@ health response suitable for Kubernetes readiness and liveness probes.
   - [Quick Start](#quick-start)
   - [Testing](#testing)
   - [Versioning](#versioning)
-- [Full disclosure](#full-disclosure)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -264,13 +270,6 @@ git describe --tags --always
 ```
 
 Release history is maintained in [CHANGELOG.md](CHANGELOG.md).
-
-## Full disclosure
-
-I started this project before agentic coding was a thing, so its roots are
-hand-coded. I have since transitioned to using
-[Claude Code](https://claude.com/claude-code) to maintain it. I also rely
-heavily on my tool [milhouse](https://github.com/twistingmercury/milhouse).
 
 ## Contributing
 
