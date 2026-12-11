@@ -1,6 +1,6 @@
 services:
   cassandra:
-    image: cassandra:5.0@sha256:618a493bcf1f817ea2f07288a46fa76fb2d9c4dfd5a04c28227336405782889c
+    image: cassandra:5.0@sha256:2f273c245a9252da83fae68a926036c4ed7988c69a847c7b6e73e8f802eada31
     container_name: cassandra-container
     ports:
       - "9042:9042"
